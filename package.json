@@ -1,0 +1,16 @@
+{
+  "name": "pstack",
+  "private": true,
+  "version": "1.0.0",
+  "description": "If you want to go fast, go deep first. pstack helps you write less, but higher quality code. rigorous agent workflows you can parallelize with confidence. Claude Code port of pstack; original by Lauren Tan (poteto).",
+  "author": {
+    "name": "Muscar1a",
+    "url": "https://github.com/Muscar1a"
+  },
+  "homepage": "https://github.com/Muscar1a/pstack-crew",
+  "repository": "https://github.com/Muscar1a/pstack-crew",
+  "license": "MIT",
+  "peerDependencies": {
+    "typebox": "*"
+  }
+}

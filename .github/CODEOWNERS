@@ -1,0 +1,7 @@
+# Requests maintainer review on security- and release-sensitive paths. The main
+# ruleset does not require code-owner review, so this does not block a merge.
+/.github/ @Muscar1a
+/SECURITY.md @Muscar1a
+/installer/ @Muscar1a
+/tools/forks.json @Muscar1a
+/tools/release.mjs @Muscar1a
