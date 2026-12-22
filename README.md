@@ -43,8 +43,6 @@ A localized bug with a demonstrated cause can use the [focused-fix exception](pl
 
 [Other playbooks](plugins/pstack/skills/poteto-mode/SKILL.md#playbooks) cover planning, features, refactoring, performance issues, investigations, prototypes, PR maintenance, shipping, and longer projects.
 
-![poteto-mode on Claude Code turns a request into verified work. Choose a playbook, plan and delegate with architect, arena, or swarm, then review and verify with interrogate, tests, and measurements. Project playbooks customize the workflow, and setup-pstack configures the model and reasoning effort per role. Supporting skills include how, why, and unslop.](assets/pstack-overview.png)
-
 ## Details
 
 - [Skills and slash commands](docs/reference.md#slash-commands)
