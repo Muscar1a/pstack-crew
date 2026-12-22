@@ -793,6 +793,7 @@ function overrideSheetBlock(models) {
     "the values here override those defaults. Delete a line to fall back to the skill default. " +
     "A value of `inherit-parent` or `auto` runs that role on the parent session's model (the `Agent` call omits `model`); " +
     "an alias entry in a panel list still counts toward that panel's fan-out. " +
+    "A `provider:model` value (e.g. `agy:gemini-4-hydrogen-low`) applies to all pstack skills and dispatches via `node <plugin>/scripts/dispatch-worker.mjs` instead of the Claude `Agent` tool (never fall back to another model on error). " +
     "A model may carry a reasoning effort, as in `opus @xhigh` (levels: " + models.efforts.join(", ") + "); " +
     "the role's subagent then runs at that level, each entry of a panel list on its own. " +
     "`default effort` sets the level for a value without one; `session` starts from the parent session's effort. " +
