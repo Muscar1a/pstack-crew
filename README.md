@@ -1,7 +1,5 @@
 # pstack
 
-![pstack — Plan, Delegate, Verify — Claude Code port.](assets/pstack-header.png)
-
 Lauren Tan's [pstack](https://github.com/cursor/plugins/tree/main/pstack) is an opinionated Cursor skill stack that improves agent outcomes. This repository is the Claude Code port. It tracks upstream and also carries named policy forks, each declared in [`tools/forks.json`](tools/forks.json).
 
 Tell `poteto-mode` your goal and it will invoke the correct workflow for the task. It keeps your code concise, simple and verified.
@@ -31,7 +29,7 @@ This fork is installed through Claude Code's marketplace above (no npm package o
 
 pstack provides automatic routing on Claude Code.
 
-Run `setup-pstack` to turn automatic routing on or off, change model defaults, or set a reasoning effort per role (`arena runners: opus @xhigh, fable @max`). See the [routing reference](docs/reference.md#automatic-routing).
+Run `setup-pstack` to turn automatic routing on or off, change model defaults, or set a reasoning effort per role (`arena runners: opus @xhigh, fable @max`). `setup-pstack` also detects local CLI providers such as `agy`, so roles can use `provider:model` entries (for example `agy:gemini-4-neon-high`) directly without Orca. See the [routing reference](docs/reference.md#automatic-routing).
 
 ## Getting started
 
@@ -72,6 +70,7 @@ This repository is a fork and builds on other people's work:
 - [pstack](https://github.com/cursor/plugins/tree/main/pstack) by Lauren Tan (poteto), the original skill stack, along with the Cursor team-kit and thermos skills it imports.
 - [pstack-claude](https://github.com/michael-denyer/pstack-claude) by Michael Denyer, the Claude Code port this repository is forked from. The generator, the SessionStart hook, the CI and the fork registry come from there.
 - [open-pstack](https://www.npmjs.com/package/open-pstack), the installer published from that repository's `installer/` directory.
+- [pstack-crew](https://github.com/Muscar1a/pstack-crew) by [Muscar1a](https://github.com/Muscar1a), trims non-Claude runtimes and adds direct `provider:model` CLI dispatch (`agy`, ...)
 
 ## License
 
